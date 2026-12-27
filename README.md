@@ -28,7 +28,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/score-types-dark.svg"><img src="assets/score-types-light.svg" width="410" alt="LeetCode problem types: 278 coding, 42 database."></picture>
 <a href="https://leetcode.com/u/Vivii/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges-dark.svg"><img src="assets/badges-light.svg" width="824" alt="LeetCode badges: 100 Days 2026, Oct 2026, Sep 2026, Aug 2026, Jul 2026"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-github-dark.svg"><img src="assets/activity-github-light.svg" width="824" alt="GitHub timeline: 751 contributions in the last year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-github-dark.svg"><img src="assets/activity-github-light.svg" width="824" alt="GitHub timeline: 752 contributions in the last year."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-leetcode-dark.svg"><img src="assets/activity-leetcode-light.svg" width="824" alt="LeetCode activity: 155 active days in the last year."></picture>
 
 </div>
