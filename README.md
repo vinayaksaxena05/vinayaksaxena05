@@ -24,11 +24,11 @@
 <a href="https://github.com/vinayaksaxena05/claude-multi-agent-engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-agents-dark.svg"><img src="assets/project-agents-light.svg" width="410" alt="Claude Agents: a starter kit that runs 12 specialist AI agents, with a live dashboard"></picture></a>
 <a href="https://github.com/vinayaksaxena05/fortyguard-evaluation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fortyguard-dark.svg"><img src="assets/project-fortyguard-light.svg" width="410" alt="FortyGuard evaluation: a test harness for a temperature data API"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/score-difficulty-dark.svg"><img src="assets/score-difficulty-light.svg" width="410" alt="LeetCode: 320 solved. 121 easy, 149 medium, 50 hard."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/score-types-dark.svg"><img src="assets/score-types-light.svg" width="410" alt="LeetCode problem types: 278 coding, 42 database."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/score-difficulty-dark.svg"><img src="assets/score-difficulty-light.svg" width="410" alt="LeetCode: 321 solved. 121 easy, 150 medium, 50 hard."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/score-types-dark.svg"><img src="assets/score-types-light.svg" width="410" alt="LeetCode problem types: 279 coding, 42 database."></picture>
 <a href="https://leetcode.com/u/Vivii/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges-dark.svg"><img src="assets/badges-light.svg" width="824" alt="LeetCode badges: 100 Days 2026, Oct 2026, Sep 2026, Aug 2026, Jul 2026"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-github-dark.svg"><img src="assets/activity-github-light.svg" width="824" alt="GitHub timeline: 752 contributions in the last year."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-leetcode-dark.svg"><img src="assets/activity-leetcode-light.svg" width="824" alt="LeetCode activity: 155 active days in the last year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-github-dark.svg"><img src="assets/activity-github-light.svg" width="824" alt="GitHub timeline: 755 contributions in the last year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-leetcode-dark.svg"><img src="assets/activity-leetcode-light.svg" width="824" alt="LeetCode activity: 156 active days in the last year."></picture>
 
 </div>
